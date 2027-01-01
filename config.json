@@ -1,0 +1,96 @@
+{
+  "channels": {
+    "request": "1582716013168824391",
+    "result": "1582716097487179887",
+    "pending": "1582716190646730853"
+  },
+  "warnRoles": [
+    "1582714790504177734",
+    "1582714838654910535",
+    "1582714865410375721"
+  ],
+  "strikeRoles": [
+    "1584911908514041917",
+    "1584911983965114468",
+    "1584912041641115718"
+  ],
+  "warnLogs": "1584666207913779373",
+  "strikeLogs": "1582389584879157419",
+  "applicationRequests": "1582735784857964645",
+  "applicationAccepted": "1584612914663268493",
+  "applicationDeclined": "1582735932447002694",
+  "forumChannel": "1583724405547204698",
+  "suggestionChannel": "1585192297727795231",
+  "brand": "MCCTiers",
+  "staffUpdates": "1582389565899939871",
+  "staffImage": "",
+  "ticketLogs": "1584659369616875620",
+  "ticketCategory": "1584916392795439144",
+  "highStaffRole": "1582455053011259624",
+  "muteMinRole": "1582389506248806400",
+  "mainStaffRole": "1582389518403764316",
+  "ranks": [
+    {
+      "name": "Owner",
+      "id": "1582381938923016302",
+      "loaDays": 3650
+    },
+    {
+      "name": "Overseer",
+      "id": "1582389490041888929",
+      "loaDays": 50
+    },
+    {
+      "name": "Root",
+      "id": "1582389491832717342",
+      "loaDays": 40
+    },
+    {
+      "name": "Administrator",
+      "id": "1582389493049200660",
+      "loaDays": 35
+    },
+    {
+      "name": "High Staff",
+      "id": "1582455053011259624",
+      "loaDays": 30
+    },
+    {
+      "name": "Regulator",
+      "id": "1582389494705823915",
+      "loaDays": 27
+    },
+    {
+      "name": "Sr. Moderator",
+      "id": "1582389495897006090",
+      "loaDays": 24
+    },
+    {
+      "name": "Moderator",
+      "id": "1582389497851674755",
+      "loaDays": 20
+    },
+    {
+      "name": "Network Moderator",
+      "id": "1582389504025694259",
+      "loaDays": 17
+    },
+    {
+      "name": "Sr. Helper",
+      "id": "1582389506248806400",
+      "loaDays": 15
+    },
+    {
+      "name": "Helper",
+      "id": "1582389508081721404",
+      "loaDays": 10
+    }
+  ],
+  "commandLogs": "1586050041662148760",
+  "trapLogs": "1586050041662148760",
+  "punishmentsChannel": "1582419985769173104",
+  "evidenceChannel": "1587433988539031684",
+  "ssLogs": "1587433988539031684",
+  "memberInfo": "1586322923860529152",
+  "highResults": "1582428179308740649"
+}
