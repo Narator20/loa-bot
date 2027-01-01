@@ -1,21 +1,3 @@
-# Discord LOA Bot (discord.js v14)
-
-## Included features
-- `/loa` works only in the configured normal LOA channel.
-- The bot identifies the member's rank role and enforces its maximum duration.
-- Requests are sent to the Pending LOA channel with Accept / Decline buttons.
-- Only members with the configured High Staff role can review requests.
-- Accepting adds the LOA role and posts the approved request in Accepted LOA.
-- Declining asks the reviewer for a reason and posts the result in Declined LOA.
-- The bot prevents duplicate pending/active requests.
-- Approved timed LOAs automatically lose the LOA role after their requested number of days.
-- Requests are saved in `data.json`, so they survive bot restarts.
-
-## Duration policy
-Administrator, Server Manager, and Overseer have a maximum of 60 days (2 x 30-day months).
-Owner has no configured maximum; they still enter a positive number of days, and that duration is used for automatic role removal.
-If a member has multiple configured rank roles, the largest allowance applies.
-
 ## Setup (Windows PowerShell)
 1. Install Node.js (Node 20 or newer recommended).
 2. Extract this folder somewhere convenient.
